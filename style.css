@@ -1,0 +1,68 @@
+body {
+    font-family: "Agrave Pro", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url(Colorful-Sound-Wave.png);
+    background-repeat: no-repeat;   
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    /* background: linear-gradient(to right, #d7dcff, #862a00);    
+    background-repeat: no-repeat;
+    background-attachment: fixed; */
+}
+header {
+    font-family: "Noto Serif",sans-serif;
+    color:  #bcc5ff;
+    padding: 20px;
+    text-align:center;
+    font-size: 24px;
+   
+}
+
+p {
+    color: rgb(52, 172, 236);
+    font-family: "Noto Serif", sans-serif;
+    font-size: 30px;
+    margin: 20px;
+    border-style:outset;
+    border-width: 5px;
+    border-color: #020a48;
+    border-radius: 10px;
+    padding: 10px;
+}
+#p2 {
+    color: rgb(255, 255, 255);
+    font-family: "Agrave Pro", sans-serif;
+    font-size: 18px;
+    margin: 20px;
+    border-style:none;
+}
+#box1 {
+    border: 1px;
+    height: 100px;
+    width: 300px;
+    background-color:#602403;
+    border-radius: 10px;
+    padding: 10px;
+    top: 20px;
+    left: 50 px;
+    position: relative;
+    margin: 20px;
+    
+}
+#box2 {
+    border: 1px;
+    height: 100px;
+    width: 300px;
+    background-color: #a1451a;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    padding: 10px;
+}
+
+a:link {
+    color: lawngreen;
+}
