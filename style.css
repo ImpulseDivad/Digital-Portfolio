@@ -72,7 +72,7 @@ a:link {
     font-size: 50px;
     margin-top: 20px;
 }
-.cube_side{
+.cube_side1{
     position: absolute;
     left: 500px;
     top: 50px;
@@ -98,4 +98,11 @@ a:link {
   align-items: center;
   justify-content: center;
   position: relative;
+}
+.cube_side2{
+    position: absolute;
+    left: 500px + 300px;
+    top: 50px;
+    transform: skewX(-30deg);   
+    transform: skewY(-30deg);
 }
